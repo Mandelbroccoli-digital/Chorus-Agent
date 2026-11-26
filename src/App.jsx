@@ -4,7 +4,7 @@ import chatStore from './stores/chatStore.js';
 import sessionStore from './stores/sessionStore.js';
 import telemetryStore from './stores/telemetryStore.js';
 import computerUseStore from './stores/computerUseStore.js';
-import useSettingsStore from './stores/settingsStore.js';
+import useSettingsStore from './stores/settingStore.js';
 
 const useChatStore = chatStore;
 const useSessionStore = sessionStore;

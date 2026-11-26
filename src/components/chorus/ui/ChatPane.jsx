@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { Send, Paperclip, Plus } from 'lucide-react';
-import useSettingsStore from '../../../stores/settingsStore.js';
+import useSettingsStore from '../../../stores/settingStore.js';
 
 export function ChatPane({
   messages,
